@@ -1,0 +1,1491 @@
+Version 4.0 HI-TECH Software Intermediate Code
+"40 ./clcd.h
+[; ;./clcd.h: 40: void clcd_print(const char *str, unsigned char addr);
+[v _clcd_print `(v ~T0 @X0 0 ef2`*Cuc`uc ]
+"42
+[; ;./clcd.h: 42: void clear_screen(void);
+[v _clear_screen `(v ~T0 @X0 0 ef ]
+"2890 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2890: extern volatile __bit TMR2ON __attribute__((address(0x92)));
+[v _TMR2ON `Vb ~T0 @X0 0 e@146 ]
+"2698
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2698: extern volatile __bit RC2 __attribute__((address(0x3A)));
+[v _RC2 `Vb ~T0 @X0 0 e@58 ]
+"39 ./clcd.h
+[; ;./clcd.h: 39: void clcd_putch(const char data, unsigned char addr);
+[v _clcd_putch `(v ~T0 @X0 0 ef2`Cuc`uc ]
+[v F164 `(v ~T0 @X0 1 tf1`ul ]
+"20 C:\Program Files\Microchip\xc8\v3.10\pic\include/builtins.h
+[v __delay `JF164 ~T0 @X0 0 e ]
+[p i __delay ]
+"2695 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2695: extern volatile __bit RC1 __attribute__((address(0x39)));
+[v _RC1 `Vb ~T0 @X0 0 e@57 ]
+"38 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 38: __asm("INDF equ 00h");
+[; <" INDF equ 00h ;# ">
+"45
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 45: __asm("TMR0 equ 01h");
+[; <" TMR0 equ 01h ;# ">
+"52
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 52: __asm("PCL equ 02h");
+[; <" PCL equ 02h ;# ">
+"59
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 59: __asm("STATUS equ 03h");
+[; <" STATUS equ 03h ;# ">
+"145
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 145: __asm("FSR equ 04h");
+[; <" FSR equ 04h ;# ">
+"152
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 152: __asm("PORTA equ 05h");
+[; <" PORTA equ 05h ;# ">
+"202
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 202: __asm("PORTB equ 06h");
+[; <" PORTB equ 06h ;# ">
+"264
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 264: __asm("PORTC equ 07h");
+[; <" PORTC equ 07h ;# ">
+"326
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 326: __asm("PORTD equ 08h");
+[; <" PORTD equ 08h ;# ">
+"388
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 388: __asm("PORTE equ 09h");
+[; <" PORTE equ 09h ;# ">
+"420
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 420: __asm("PCLATH equ 0Ah");
+[; <" PCLATH equ 0Ah ;# ">
+"440
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 440: __asm("INTCON equ 0Bh");
+[; <" INTCON equ 0Bh ;# ">
+"518
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 518: __asm("PIR1 equ 0Ch");
+[; <" PIR1 equ 0Ch ;# ">
+"580
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 580: __asm("PIR2 equ 0Dh");
+[; <" PIR2 equ 0Dh ;# ">
+"620
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 620: __asm("TMR1 equ 0Eh");
+[; <" TMR1 equ 0Eh ;# ">
+"627
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 627: __asm("TMR1L equ 0Eh");
+[; <" TMR1L equ 0Eh ;# ">
+"634
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 634: __asm("TMR1H equ 0Fh");
+[; <" TMR1H equ 0Fh ;# ">
+"641
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 641: __asm("T1CON equ 010h");
+[; <" T1CON equ 010h ;# ">
+"716
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 716: __asm("TMR2 equ 011h");
+[; <" TMR2 equ 011h ;# ">
+"723
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 723: __asm("T2CON equ 012h");
+[; <" T2CON equ 012h ;# ">
+"794
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 794: __asm("SSPBUF equ 013h");
+[; <" SSPBUF equ 013h ;# ">
+"801
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 801: __asm("SSPCON equ 014h");
+[; <" SSPCON equ 014h ;# ">
+"871
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 871: __asm("CCPR1 equ 015h");
+[; <" CCPR1 equ 015h ;# ">
+"878
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 878: __asm("CCPR1L equ 015h");
+[; <" CCPR1L equ 015h ;# ">
+"885
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 885: __asm("CCPR1H equ 016h");
+[; <" CCPR1H equ 016h ;# ">
+"892
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 892: __asm("CCP1CON equ 017h");
+[; <" CCP1CON equ 017h ;# ">
+"950
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 950: __asm("RCSTA equ 018h");
+[; <" RCSTA equ 018h ;# ">
+"1045
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1045: __asm("TXREG equ 019h");
+[; <" TXREG equ 019h ;# ">
+"1052
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1052: __asm("RCREG equ 01Ah");
+[; <" RCREG equ 01Ah ;# ">
+"1059
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1059: __asm("CCPR2 equ 01Bh");
+[; <" CCPR2 equ 01Bh ;# ">
+"1066
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1066: __asm("CCPR2L equ 01Bh");
+[; <" CCPR2L equ 01Bh ;# ">
+"1073
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1073: __asm("CCPR2H equ 01Ch");
+[; <" CCPR2H equ 01Ch ;# ">
+"1080
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1080: __asm("CCP2CON equ 01Dh");
+[; <" CCP2CON equ 01Dh ;# ">
+"1138
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1138: __asm("ADRESH equ 01Eh");
+[; <" ADRESH equ 01Eh ;# ">
+"1145
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1145: __asm("ADCON0 equ 01Fh");
+[; <" ADCON0 equ 01Fh ;# ">
+"1241
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1241: __asm("OPTION_REG equ 081h");
+[; <" OPTION_REG equ 081h ;# ">
+"1311
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1311: __asm("TRISA equ 085h");
+[; <" TRISA equ 085h ;# ">
+"1361
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1361: __asm("TRISB equ 086h");
+[; <" TRISB equ 086h ;# ">
+"1423
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1423: __asm("TRISC equ 087h");
+[; <" TRISC equ 087h ;# ">
+"1485
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1485: __asm("TRISD equ 088h");
+[; <" TRISD equ 088h ;# ">
+"1547
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1547: __asm("TRISE equ 089h");
+[; <" TRISE equ 089h ;# ">
+"1604
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1604: __asm("PIE1 equ 08Ch");
+[; <" PIE1 equ 08Ch ;# ">
+"1666
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1666: __asm("PIE2 equ 08Dh");
+[; <" PIE2 equ 08Dh ;# ">
+"1706
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1706: __asm("PCON equ 08Eh");
+[; <" PCON equ 08Eh ;# ">
+"1740
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1740: __asm("SSPCON2 equ 091h");
+[; <" SSPCON2 equ 091h ;# ">
+"1802
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1802: __asm("PR2 equ 092h");
+[; <" PR2 equ 092h ;# ">
+"1809
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1809: __asm("SSPADD equ 093h");
+[; <" SSPADD equ 093h ;# ">
+"1816
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1816: __asm("SSPSTAT equ 094h");
+[; <" SSPSTAT equ 094h ;# ">
+"1985
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 1985: __asm("TXSTA equ 098h");
+[; <" TXSTA equ 098h ;# ">
+"2066
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2066: __asm("SPBRG equ 099h");
+[; <" SPBRG equ 099h ;# ">
+"2073
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2073: __asm("CMCON equ 09Ch");
+[; <" CMCON equ 09Ch ;# ">
+"2143
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2143: __asm("CVRCON equ 09Dh");
+[; <" CVRCON equ 09Dh ;# ">
+"2208
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2208: __asm("ADRESL equ 09Eh");
+[; <" ADRESL equ 09Eh ;# ">
+"2215
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2215: __asm("ADCON1 equ 09Fh");
+[; <" ADCON1 equ 09Fh ;# ">
+"2274
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2274: __asm("EEDATA equ 010Ch");
+[; <" EEDATA equ 010Ch ;# ">
+"2281
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2281: __asm("EEADR equ 010Dh");
+[; <" EEADR equ 010Dh ;# ">
+"2288
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2288: __asm("EEDATH equ 010Eh");
+[; <" EEDATH equ 010Eh ;# ">
+"2295
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2295: __asm("EEADRH equ 010Fh");
+[; <" EEADRH equ 010Fh ;# ">
+"2302
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2302: __asm("EECON1 equ 018Ch");
+[; <" EECON1 equ 018Ch ;# ">
+"2347
+[; ;C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/PIC16Fxxx_DFP/1.8.167/xc8\pic\include\proc/pic16f877a.h: 2347: __asm("EECON2 equ 018Dh");
+[; <" EECON2 equ 018Dh ;# ">
+"16 ./main.h
+[p x WDTE  =  OFF ]
+"11 micro_oven_def.c
+[; ;micro_oven_def.c: 11: signed char min,sec;
+[v _min `c ~T0 @X0 1 e ]
+[v _sec `c ~T0 @X0 1 e ]
+"12
+[; ;micro_oven_def.c: 12: unsigned char timer_flag;
+[v _timer_flag `uc ~T0 @X0 1 e ]
+"16
+[; ;micro_oven_def.c: 16: static void set_time(unsigned char key)
+[v _set_time `(v ~T0 @X0 1 sf1`uc ]
+"17
+[; ;micro_oven_def.c: 17: {
+{
+[e :U _set_time ]
+"16
+[; ;micro_oven_def.c: 16: static void set_time(unsigned char key)
+[v _key `uc ~T0 @X0 1 r1 ]
+"17
+[; ;micro_oven_def.c: 17: {
+[f ]
+"18
+[; ;micro_oven_def.c: 18:     static unsigned char delay = 6,field_flag = 0, place_flag = 0;
+[v F1040 `uc ~T0 @X0 1 s delay ]
+[i F1040
+-> -> 6 `i `uc
+]
+[v F1041 `uc ~T0 @X0 1 s field_flag ]
+[i F1041
+-> -> 0 `i `uc
+]
+[v F1042 `uc ~T0 @X0 1 s place_flag ]
+[i F1042
+-> -> 0 `i `uc
+]
+"19
+[; ;micro_oven_def.c: 19:     clcd_print("SET TIME <MM::SS>",(0x80 + 0));
+[e ( _clcd_print (2 , :s 1C -> + -> 128 `i -> 0 `i `uc ]
+"20
+[; ;micro_oven_def.c: 20:     clcd_print("TIME: ",(0xC0 + 0));
+[e ( _clcd_print (2 , :s 2C -> + -> 192 `i -> 0 `i `uc ]
+"22
+[; ;micro_oven_def.c: 22:     if(key !=0xFF)
+[e $ ! != -> _key `i -> 255 `i 100  ]
+"23
+[; ;micro_oven_def.c: 23:     {
+{
+"24
+[; ;micro_oven_def.c: 24:         if(key != '*' && key !='#' && (place_flag == 0 || place_flag == 1))
+[e $ ! && && != -> _key `ui -> 42 `ui != -> _key `ui -> 35 `ui || == -> F1042 `i -> 0 `i == -> F1042 `i -> 1 `i 101  ]
+"25
+[; ;micro_oven_def.c: 25:         {
+{
+"26
+[; ;micro_oven_def.c: 26:             sec = (sec * 10) + key;
+[e = _sec -> + * -> _sec `i -> 10 `i -> _key `i `c ]
+"27
+[; ;micro_oven_def.c: 27:             place_flag++;
+[e ++ F1042 -> -> 1 `i `uc ]
+"28
+[; ;micro_oven_def.c: 28:             if(place_flag == 2 )
+[e $ ! == -> F1042 `i -> 2 `i 102  ]
+"29
+[; ;micro_oven_def.c: 29:             {
+{
+"30
+[; ;micro_oven_def.c: 30:                 field_flag = 1;
+[e = F1041 -> -> 1 `i `uc ]
+"31
+[; ;micro_oven_def.c: 31:             }
+}
+[e :U 102 ]
+"32
+[; ;micro_oven_def.c: 32:         }
+}
+[e $U 103  ]
+"34
+[; ;micro_oven_def.c: 34:         else if(key != '*' && key !='#' && (place_flag == 2 || place_flag == 3))
+[e :U 101 ]
+[e $ ! && && != -> _key `ui -> 42 `ui != -> _key `ui -> 35 `ui || == -> F1042 `i -> 2 `i == -> F1042 `i -> 3 `i 104  ]
+"35
+[; ;micro_oven_def.c: 35:         {
+{
+"36
+[; ;micro_oven_def.c: 36:             min = (min * 10) + key;
+[e = _min -> + * -> _min `i -> 10 `i -> _key `i `c ]
+"37
+[; ;micro_oven_def.c: 37:             place_flag++;
+[e ++ F1042 -> -> 1 `i `uc ]
+"38
+[; ;micro_oven_def.c: 38:         }
+}
+[e $U 105  ]
+"40
+[; ;micro_oven_def.c: 40:         else if(key == '*')
+[e :U 104 ]
+[e $ ! == -> _key `ui -> 42 `ui 106  ]
+"41
+[; ;micro_oven_def.c: 41:         {
+{
+"42
+[; ;micro_oven_def.c: 42:             min = 0;
+[e = _min -> -> 0 `i `c ]
+"43
+[; ;micro_oven_def.c: 43:             sec = 0;
+[e = _sec -> -> 0 `i `c ]
+"44
+[; ;micro_oven_def.c: 44:             field_flag = 0;
+[e = F1041 -> -> 0 `i `uc ]
+"45
+[; ;micro_oven_def.c: 45:             place_flag = 0;
+[e = F1042 -> -> 0 `i `uc ]
+"46
+[; ;micro_oven_def.c: 46:         }
+}
+[e $U 107  ]
+"47
+[; ;micro_oven_def.c: 47:         else if(key == '#')
+[e :U 106 ]
+[e $ ! == -> _key `ui -> 35 `ui 108  ]
+"48
+[; ;micro_oven_def.c: 48:         {
+{
+"49
+[; ;micro_oven_def.c: 49:             field_flag = 0;
+[e = F1041 -> -> 0 `i `uc ]
+"50
+[; ;micro_oven_def.c: 50:             place_flag = 0;
+[e = F1042 -> -> 0 `i `uc ]
+"51
+[; ;micro_oven_def.c: 51:             timer_flag = 1;
+[e = _timer_flag -> -> 1 `i `uc ]
+"52
+[; ;micro_oven_def.c: 52:             clear_screen();
+[e ( _clear_screen ..  ]
+"53
+[; ;micro_oven_def.c: 53:             TMR2ON = 1;
+[e = _TMR2ON -> -> 1 `i `b ]
+"54
+[; ;micro_oven_def.c: 54:             RC2 = 1;
+[e = _RC2 -> -> 1 `i `b ]
+"55
+[; ;micro_oven_def.c: 55:             return;
+[e $UE 99  ]
+"56
+[; ;micro_oven_def.c: 56:         }
+}
+[e :U 108 ]
+[e :U 107 ]
+[e :U 105 ]
+[e :U 103 ]
+"57
+[; ;micro_oven_def.c: 57:     }
+}
+[e :U 100 ]
+"58
+[; ;micro_oven_def.c: 58:     if(field_flag == 0)
+[e $ ! == -> F1041 `i -> 0 `i 109  ]
+"59
+[; ;micro_oven_def.c: 59:     {
+{
+"60
+[; ;micro_oven_def.c: 60:         clcd_putch((min/10)+'0',(0xC0 + 6));
+[e ( _clcd_putch (2 , -> + -> / -> _min `i -> 10 `i `ui -> 48 `ui `uc -> + -> 192 `i -> 6 `i `uc ]
+"61
+[; ;micro_oven_def.c: 61:         clcd_putch((min%10)+'0',(0xC0 + 7));
+[e ( _clcd_putch (2 , -> + -> % -> _min `i -> 10 `i `ui -> 48 `ui `uc -> + -> 192 `i -> 7 `i `uc ]
+"62
+[; ;micro_oven_def.c: 62:         clcd_putch(':',(0xC0 + 8));
+[e ( _clcd_putch (2 , -> -> 58 `ui `uc -> + -> 192 `i -> 8 `i `uc ]
+"63
+[; ;micro_oven_def.c: 63:         if(--delay > 3)
+[e $ ! > -> =- F1040 -> -> 1 `i `uc `i -> 3 `i 110  ]
+"64
+[; ;micro_oven_def.c: 64:         {
+{
+"65
+[; ;micro_oven_def.c: 65:             clcd_putch((sec / 10) + '0', (0xC0 + 9));
+[e ( _clcd_putch (2 , -> + -> / -> _sec `i -> 10 `i `ui -> 48 `ui `uc -> + -> 192 `i -> 9 `i `uc ]
+"66
+[; ;micro_oven_def.c: 66:             clcd_putch((sec % 10) + '0', (0xC0 + 10));
+[e ( _clcd_putch (2 , -> + -> % -> _sec `i -> 10 `i `ui -> 48 `ui `uc -> + -> 192 `i -> 10 `i `uc ]
+"67
+[; ;micro_oven_def.c: 67:         }
+}
+[e $U 111  ]
+"68
+[; ;micro_oven_def.c: 68:         else if(delay>0 && delay < 3)
+[e :U 110 ]
+[e $ ! && > -> F1040 `i -> 0 `i < -> F1040 `i -> 3 `i 112  ]
+"69
+[; ;micro_oven_def.c: 69:         {
+{
+"70
+[; ;micro_oven_def.c: 70:             clcd_print("  ", (0xC0 + 9));
+[e ( _clcd_print (2 , :s 3C -> + -> 192 `i -> 9 `i `uc ]
+"71
+[; ;micro_oven_def.c: 71:         }
+}
+[e $U 113  ]
+"72
+[; ;micro_oven_def.c: 72:         else if(delay<=0)
+[e :U 112 ]
+[e $ ! <= -> F1040 `i -> 0 `i 114  ]
+"73
+[; ;micro_oven_def.c: 73:         {
+{
+"74
+[; ;micro_oven_def.c: 74:             delay = 6;
+[e = F1040 -> -> 6 `i `uc ]
+"75
+[; ;micro_oven_def.c: 75:         }
+}
+[e :U 114 ]
+[e :U 113 ]
+[e :U 111 ]
+"76
+[; ;micro_oven_def.c: 76:     }
+}
+[e $U 115  ]
+"77
+[; ;micro_oven_def.c: 77:     else if(field_flag == 1)
+[e :U 109 ]
+[e $ ! == -> F1041 `i -> 1 `i 116  ]
+"78
+[; ;micro_oven_def.c: 78:     {
+{
+"79
+[; ;micro_oven_def.c: 79:          if(--delay > 3)
+[e $ ! > -> =- F1040 -> -> 1 `i `uc `i -> 3 `i 117  ]
+"80
+[; ;micro_oven_def.c: 80:         {
+{
+"81
+[; ;micro_oven_def.c: 81:             clcd_putch((min / 10) + '0', (0xC0 + 6));
+[e ( _clcd_putch (2 , -> + -> / -> _min `i -> 10 `i `ui -> 48 `ui `uc -> + -> 192 `i -> 6 `i `uc ]
+"82
+[; ;micro_oven_def.c: 82:             clcd_putch((min % 10) + '0', (0xC0 + 7));
+[e ( _clcd_putch (2 , -> + -> % -> _min `i -> 10 `i `ui -> 48 `ui `uc -> + -> 192 `i -> 7 `i `uc ]
+"83
+[; ;micro_oven_def.c: 83:         }
+}
+[e $U 118  ]
+"84
+[; ;micro_oven_def.c: 84:         else if(delay > 0 && delay < 3)
+[e :U 117 ]
+[e $ ! && > -> F1040 `i -> 0 `i < -> F1040 `i -> 3 `i 119  ]
+"85
+[; ;micro_oven_def.c: 85:         {
+{
+"86
+[; ;micro_oven_def.c: 86:             clcd_print("  ", (0xC0 + 6));
+[e ( _clcd_print (2 , :s 4C -> + -> 192 `i -> 6 `i `uc ]
+"87
+[; ;micro_oven_def.c: 87:         }
+}
+[e $U 120  ]
+"88
+[; ;micro_oven_def.c: 88:         else if(delay <= 0)
+[e :U 119 ]
+[e $ ! <= -> F1040 `i -> 0 `i 121  ]
+"89
+[; ;micro_oven_def.c: 89:         {
+{
+"90
+[; ;micro_oven_def.c: 90:             delay = 6;
+[e = F1040 -> -> 6 `i `uc ]
+"91
+[; ;micro_oven_def.c: 91:         }
+}
+[e :U 121 ]
+[e :U 120 ]
+[e :U 118 ]
+"93
+[; ;micro_oven_def.c: 93:         clcd_putch(':', (0xC0 + 8));
+[e ( _clcd_putch (2 , -> -> 58 `ui `uc -> + -> 192 `i -> 8 `i `uc ]
+"94
+[; ;micro_oven_def.c: 94:         clcd_putch((sec / 10) + '0', (0xC0 + 9));
+[e ( _clcd_putch (2 , -> + -> / -> _sec `i -> 10 `i `ui -> 48 `ui `uc -> + -> 192 `i -> 9 `i `uc ]
+"95
+[; ;micro_oven_def.c: 95:         clcd_putch((sec % 10) + '0', (0xC0 + 10));
+[e ( _clcd_putch (2 , -> + -> % -> _sec `i -> 10 `i `ui -> 48 `ui `uc -> + -> 192 `i -> 10 `i `uc ]
+"96
+[; ;micro_oven_def.c: 96:     }
+}
+[e :U 116 ]
+[e :U 115 ]
+"97
+[; ;micro_oven_def.c: 97:     clcd_print("*:CLEAR  #:ENTER", (0xD0 + 0));
+[e ( _clcd_print (2 , :s 5C -> + -> 208 `i -> 0 `i `uc ]
+"100
+[; ;micro_oven_def.c: 100: }
+[e :UE 99 ]
+}
+"102
+[; ;micro_oven_def.c: 102: static void timer(unsigned char key)
+[v _timer `(v ~T0 @X0 1 sf1`uc ]
+"103
+[; ;micro_oven_def.c: 103: {
+{
+[e :U _timer ]
+"102
+[; ;micro_oven_def.c: 102: static void timer(unsigned char key)
+[v _key `uc ~T0 @X0 1 r1 ]
+"103
+[; ;micro_oven_def.c: 103: {
+[f ]
+"104
+[; ;micro_oven_def.c: 104:     static unsigned char pause_flag = 0;
+[v F1045 `uc ~T0 @X0 1 s pause_flag ]
+[i F1045
+-> -> 0 `i `uc
+]
+"105
+[; ;micro_oven_def.c: 105:     if(key == 4 && pause_flag == 0)
+[e $ ! && == -> _key `i -> 4 `i == -> F1045 `i -> 0 `i 123  ]
+"106
+[; ;micro_oven_def.c: 106:     {
+{
+"107
+[; ;micro_oven_def.c: 107:         sec += 30;
+[e =+ _sec -> -> 30 `i `c ]
+"108
+[; ;micro_oven_def.c: 108:         if(sec>60)
+[e $ ! > -> _sec `i -> 60 `i 124  ]
+"109
+[; ;micro_oven_def.c: 109:         {
+{
+"110
+[; ;micro_oven_def.c: 110:             min+=1;
+[e =+ _min -> -> 1 `i `c ]
+"111
+[; ;micro_oven_def.c: 111:             sec %= 60;
+[e =% _sec -> 60 `i ]
+"112
+[; ;micro_oven_def.c: 112:         }
+}
+[e :U 124 ]
+"113
+[; ;micro_oven_def.c: 113:     }
+}
+[e $U 125  ]
+"115
+[; ;micro_oven_def.c: 115:     else if(key == 4 && pause_flag == 1)
+[e :U 123 ]
+[e $ ! && == -> _key `i -> 4 `i == -> F1045 `i -> 1 `i 126  ]
+"116
+[; ;micro_oven_def.c: 116:     {
+{
+"117
+[; ;micro_oven_def.c: 117:         pause_flag =0;
+[e = F1045 -> -> 0 `i `uc ]
+"118
+[; ;micro_oven_def.c: 118:         RC2 = 1;
+[e = _RC2 -> -> 1 `i `b ]
+"119
+[; ;micro_oven_def.c: 119:         TMR2ON = 1;
+[e = _TMR2ON -> -> 1 `i `b ]
+"120
+[; ;micro_oven_def.c: 120:     }
+}
+[e $U 127  ]
+"121
+[; ;micro_oven_def.c: 121:     else if(key == 5)
+[e :U 126 ]
+[e $ ! == -> _key `i -> 5 `i 128  ]
+"122
+[; ;micro_oven_def.c: 122:     {
+{
+"123
+[; ;micro_oven_def.c: 123:         pause_flag = 1;
+[e = F1045 -> -> 1 `i `uc ]
+"124
+[; ;micro_oven_def.c: 124:         RC2 = 0;
+[e = _RC2 -> -> 0 `i `b ]
+"125
+[; ;micro_oven_def.c: 125:         TMR2ON = 0;
+[e = _TMR2ON -> -> 0 `i `b ]
+"126
+[; ;micro_oven_def.c: 126:     }
+}
+[e $U 129  ]
+"128
+[; ;micro_oven_def.c: 128:     else if(key == 6)
+[e :U 128 ]
+[e $ ! == -> _key `i -> 6 `i 130  ]
+"129
+[; ;micro_oven_def.c: 129:     {
+{
+"130
+[; ;micro_oven_def.c: 130:         RC2 = 0;
+[e = _RC2 -> -> 0 `i `b ]
+"131
+[; ;micro_oven_def.c: 131:         pause_flag = 0;
+[e = F1045 -> -> 0 `i `uc ]
+"132
+[; ;micro_oven_def.c: 132:         timer_flag = 3;
+[e = _timer_flag -> -> 3 `i `uc ]
+"133
+[; ;micro_oven_def.c: 133:         clear_screen();
+[e ( _clear_screen ..  ]
+"134
+[; ;micro_oven_def.c: 134:         TMR2ON = 0;
+[e = _TMR2ON -> -> 0 `i `b ]
+"135
+[; ;micro_oven_def.c: 135:         return;
+[e $UE 122  ]
+"136
+[; ;micro_oven_def.c: 136:     }
+}
+[e :U 130 ]
+[e :U 129 ]
+[e :U 127 ]
+[e :U 125 ]
+"138
+[; ;micro_oven_def.c: 138:     clcd_print("TIME = ", (0x80 + 1));
+[e ( _clcd_print (2 , :s 6C -> + -> 128 `i -> 1 `i `uc ]
+"139
+[; ;micro_oven_def.c: 139:     clcd_putch((min / 10) + '0', (0x80 + 8));
+[e ( _clcd_putch (2 , -> + -> / -> _min `i -> 10 `i `ui -> 48 `ui `uc -> + -> 128 `i -> 8 `i `uc ]
+"140
+[; ;micro_oven_def.c: 140:     clcd_putch((min % 10) + '0', (0x80 + 9));
+[e ( _clcd_putch (2 , -> + -> % -> _min `i -> 10 `i `ui -> 48 `ui `uc -> + -> 128 `i -> 9 `i `uc ]
+"141
+[; ;micro_oven_def.c: 141:     clcd_putch(':', (0x80 + 10));
+[e ( _clcd_putch (2 , -> -> 58 `ui `uc -> + -> 128 `i -> 10 `i `uc ]
+"142
+[; ;micro_oven_def.c: 142:     clcd_putch((sec / 10) + '0', (0x80 + 11));
+[e ( _clcd_putch (2 , -> + -> / -> _sec `i -> 10 `i `ui -> 48 `ui `uc -> + -> 128 `i -> 11 `i `uc ]
+"143
+[; ;micro_oven_def.c: 143:     clcd_putch((sec % 10) + '0', (0x80 + 12));
+[e ( _clcd_putch (2 , -> + -> % -> _sec `i -> 10 `i `ui -> 48 `ui `uc -> + -> 128 `i -> 12 `i `uc ]
+"144
+[; ;micro_oven_def.c: 144:     clcd_print("4.START/RESUME", (0xC0 + 2));
+[e ( _clcd_print (2 , :s 7C -> + -> 192 `i -> 2 `i `uc ]
+"145
+[; ;micro_oven_def.c: 145:     clcd_print("5.PAUSE", (0x90 + 2));
+[e ( _clcd_print (2 , :s 8C -> + -> 144 `i -> 2 `i `uc ]
+"146
+[; ;micro_oven_def.c: 146:     clcd_print("6.STOP", (0xD0 + 2));
+[e ( _clcd_print (2 , :s 9C -> + -> 208 `i -> 2 `i `uc ]
+"147
+[; ;micro_oven_def.c: 147: }
+[e :UE 122 ]
+}
+"149
+[; ;micro_oven_def.c: 149: static void pre_heat(unsigned char key)
+[v _pre_heat `(v ~T0 @X0 1 sf1`uc ]
+"150
+[; ;micro_oven_def.c: 150: {
+{
+[e :U _pre_heat ]
+"149
+[; ;micro_oven_def.c: 149: static void pre_heat(unsigned char key)
+[v _key `uc ~T0 @X0 1 r1 ]
+"150
+[; ;micro_oven_def.c: 150: {
+[f ]
+"151
+[; ;micro_oven_def.c: 151:     static unsigned char delay = 6;
+[v F1048 `uc ~T0 @X0 1 s delay ]
+[i F1048
+-> -> 6 `i `uc
+]
+"152
+[; ;micro_oven_def.c: 152:     static int temp = 0;
+[v F1049 `i ~T0 @X0 1 s temp ]
+[i F1049
+-> 0 `i
+]
+"153
+[; ;micro_oven_def.c: 153:     clcd_print("SET Temp <*C>", (0x80 + 0));
+[e ( _clcd_print (2 , :s 10C -> + -> 128 `i -> 0 `i `uc ]
+"154
+[; ;micro_oven_def.c: 154:     clcd_print("TEMP = ", (0xC0 + 0));
+[e ( _clcd_print (2 , :s 11C -> + -> 192 `i -> 0 `i `uc ]
+"155
+[; ;micro_oven_def.c: 155:     if(key != 0xFF)
+[e $ ! != -> _key `i -> 255 `i 132  ]
+"156
+[; ;micro_oven_def.c: 156:     {
+{
+"157
+[; ;micro_oven_def.c: 157:         if(key != '*' && key !='#')
+[e $ ! && != -> _key `ui -> 42 `ui != -> _key `ui -> 35 `ui 133  ]
+"158
+[; ;micro_oven_def.c: 158:         {
+{
+"159
+[; ;micro_oven_def.c: 159:             temp = (temp * 10)+key;
+[e = F1049 + * F1049 -> 10 `i -> _key `i ]
+"160
+[; ;micro_oven_def.c: 160:             if(temp >180)
+[e $ ! > F1049 -> 180 `i 134  ]
+"161
+[; ;micro_oven_def.c: 161:             {
+{
+"162
+[; ;micro_oven_def.c: 162:                 clear_screen();
+[e ( _clear_screen ..  ]
+"163
+[; ;micro_oven_def.c: 163:                 clcd_print("Temp should not", (0xC0 + 1));
+[e ( _clcd_print (2 , :s 12C -> + -> 192 `i -> 1 `i `uc ]
+"164
+[; ;micro_oven_def.c: 164:                 clcd_print("exceed 180*C", (0x90 + 2));
+[e ( _clcd_print (2 , :s 13C -> + -> 144 `i -> 2 `i `uc ]
+"165
+[; ;micro_oven_def.c: 165:                 _delay((unsigned long)((3000)*(20000000/4000.0)));
+[e ( __delay (1 -> * -> -> 3000 `i `d / -> -> 20000000 `l `d .4000.0 `ul ]
+"166
+[; ;micro_oven_def.c: 166:                 clear_screen();
+[e ( _clear_screen ..  ]
+"167
+[; ;micro_oven_def.c: 167:                 temp = 0;
+[e = F1049 -> 0 `i ]
+"168
+[; ;micro_oven_def.c: 168:             }
+}
+[e :U 134 ]
+"169
+[; ;micro_oven_def.c: 169:         }
+}
+[e $U 135  ]
+"170
+[; ;micro_oven_def.c: 170:         else if(key == '*')
+[e :U 133 ]
+[e $ ! == -> _key `ui -> 42 `ui 136  ]
+"171
+[; ;micro_oven_def.c: 171:         {
+{
+"172
+[; ;micro_oven_def.c: 172:             temp = 0;
+[e = F1049 -> 0 `i ]
+"173
+[; ;micro_oven_def.c: 173:         }
+}
+[e $U 137  ]
+"174
+[; ;micro_oven_def.c: 174:         else if(key == '#' && temp >= 25)
+[e :U 136 ]
+[e $ ! && == -> _key `ui -> 35 `ui >= F1049 -> 25 `i 138  ]
+"175
+[; ;micro_oven_def.c: 175:         {
+{
+"176
+[; ;micro_oven_def.c: 176:             clear_screen();
+[e ( _clear_screen ..  ]
+"177
+[; ;micro_oven_def.c: 177:             clcd_print("Pre-heating", (0x80 + 2));
+[e ( _clcd_print (2 , :s 14C -> + -> 128 `i -> 2 `i `uc ]
+"178
+[; ;micro_oven_def.c: 178:             clcd_print("Time left: 0", (0xC0 + 0));
+[e ( _clcd_print (2 , :s 15C -> + -> 192 `i -> 0 `i `uc ]
+"179
+[; ;micro_oven_def.c: 179:             clcd_putch('s', (0xC0 + 14));
+[e ( _clcd_putch (2 , -> -> 115 `ui `uc -> + -> 192 `i -> 14 `i `uc ]
+"180
+[; ;micro_oven_def.c: 180:             sec = 59;
+[e = _sec -> -> 59 `i `c ]
+"181
+[; ;micro_oven_def.c: 181:             TMR2ON = 1;
+[e = _TMR2ON -> -> 1 `i `b ]
+"182
+[; ;micro_oven_def.c: 182:             while(sec)
+[e $U 139  ]
+[e :U 140 ]
+"183
+[; ;micro_oven_def.c: 183:             {
+{
+"184
+[; ;micro_oven_def.c: 184:                 clcd_putch((sec / 10) + '0', (0xC0 + 12));
+[e ( _clcd_putch (2 , -> + -> / -> _sec `i -> 10 `i `ui -> 48 `ui `uc -> + -> 192 `i -> 12 `i `uc ]
+"185
+[; ;micro_oven_def.c: 185:                 clcd_putch((sec % 10) + '0', (0xC0 + 13));
+[e ( _clcd_putch (2 , -> + -> % -> _sec `i -> 10 `i `ui -> 48 `ui `uc -> + -> 192 `i -> 13 `i `uc ]
+"186
+[; ;micro_oven_def.c: 186:             }
+}
+[e :U 139 ]
+"182
+[; ;micro_oven_def.c: 182:             while(sec)
+[e $ != -> _sec `i -> 0 `i 140  ]
+[e :U 141 ]
+"187
+[; ;micro_oven_def.c: 187:             TMR2ON = 0;
+[e = _TMR2ON -> -> 0 `i `b ]
+"188
+[; ;micro_oven_def.c: 188:             timer_flag = 0;
+[e = _timer_flag -> -> 0 `i `uc ]
+"189
+[; ;micro_oven_def.c: 189:             clear_screen();
+[e ( _clear_screen ..  ]
+"190
+[; ;micro_oven_def.c: 190:             return;
+[e $UE 131  ]
+"191
+[; ;micro_oven_def.c: 191:         }
+}
+[e :U 138 ]
+[e :U 137 ]
+[e :U 135 ]
+"192
+[; ;micro_oven_def.c: 192:     }
+}
+[e :U 132 ]
+"195
+[; ;micro_oven_def.c: 195:     if(--delay > 3)
+[e $ ! > -> =- F1048 -> -> 1 `i `uc `i -> 3 `i 142  ]
+"196
+[; ;micro_oven_def.c: 196:     {
+{
+"197
+[; ;micro_oven_def.c: 197:         clcd_putch((temp / 100) + '0', (0xC0 + 7));
+[e ( _clcd_putch (2 , -> + -> / F1049 -> 100 `i `ui -> 48 `ui `uc -> + -> 192 `i -> 7 `i `uc ]
+"198
+[; ;micro_oven_def.c: 198:         clcd_putch(((temp / 10) % 10) + '0', (0xC0 + 8));
+[e ( _clcd_putch (2 , -> + -> % / F1049 -> 10 `i -> 10 `i `ui -> 48 `ui `uc -> + -> 192 `i -> 8 `i `uc ]
+"199
+[; ;micro_oven_def.c: 199:         clcd_putch((temp % 10) + '0', (0xC0 + 9));
+[e ( _clcd_putch (2 , -> + -> % F1049 -> 10 `i `ui -> 48 `ui `uc -> + -> 192 `i -> 9 `i `uc ]
+"200
+[; ;micro_oven_def.c: 200:     }
+}
+[e $U 143  ]
+"201
+[; ;micro_oven_def.c: 201:     else if(delay > 0 && delay < 3)
+[e :U 142 ]
+[e $ ! && > -> F1048 `i -> 0 `i < -> F1048 `i -> 3 `i 144  ]
+"202
+[; ;micro_oven_def.c: 202:     {
+{
+"203
+[; ;micro_oven_def.c: 203:         clcd_print("   ", (0xC0 + 7));
+[e ( _clcd_print (2 , :s 16C -> + -> 192 `i -> 7 `i `uc ]
+"204
+[; ;micro_oven_def.c: 204:     }
+}
+[e $U 145  ]
+"205
+[; ;micro_oven_def.c: 205:     else if(delay <= 0)
+[e :U 144 ]
+[e $ ! <= -> F1048 `i -> 0 `i 146  ]
+"206
+[; ;micro_oven_def.c: 206:     {
+{
+"207
+[; ;micro_oven_def.c: 207:         delay = 6;
+[e = F1048 -> -> 6 `i `uc ]
+"208
+[; ;micro_oven_def.c: 208:     }
+}
+[e :U 146 ]
+[e :U 145 ]
+[e :U 143 ]
+"210
+[; ;micro_oven_def.c: 210:     clcd_print("*:CLEAR  #:ENTER", (0xD0 + 0));
+[e ( _clcd_print (2 , :s 17C -> + -> 208 `i -> 0 `i `uc ]
+"212
+[; ;micro_oven_def.c: 212: }
+[e :UE 131 ]
+}
+"214
+[; ;micro_oven_def.c: 214: void power_up(void)
+[v _power_up `(v ~T0 @X0 1 ef ]
+"215
+[; ;micro_oven_def.c: 215: {
+{
+[e :U _power_up ]
+[f ]
+"216
+[; ;micro_oven_def.c: 216:     for(int i = 0; i < 16; i++)
+{
+[v _i `i ~T0 @X0 1 a ]
+[e = _i -> 0 `i ]
+[e $ < _i -> 16 `i 148  ]
+[e $U 149  ]
+[e :U 148 ]
+"217
+[; ;micro_oven_def.c: 217:     {
+{
+"218
+[; ;micro_oven_def.c: 218:         clcd_putch(0xff, (0x80 + i));
+[e ( _clcd_putch (2 , -> -> 255 `i `uc -> + -> 128 `i _i `uc ]
+"219
+[; ;micro_oven_def.c: 219:         _delay((unsigned long)((100)*(20000000/4000.0)));
+[e ( __delay (1 -> * -> -> 100 `i `d / -> -> 20000000 `l `d .4000.0 `ul ]
+"220
+[; ;micro_oven_def.c: 220:     }
+}
+[e ++ _i -> 1 `i ]
+[e $ < _i -> 16 `i 148  ]
+[e :U 149 ]
+}
+"222
+[; ;micro_oven_def.c: 222:     clcd_print("Powering On", (0xC0 + 2));
+[e ( _clcd_print (2 , :s 18C -> + -> 192 `i -> 2 `i `uc ]
+"223
+[; ;micro_oven_def.c: 223:     clcd_print("Microwave Oven", (0x90 + 1));
+[e ( _clcd_print (2 , :s 19C -> + -> 144 `i -> 1 `i `uc ]
+"225
+[; ;micro_oven_def.c: 225:     for(int i = 0; i < 16; i++)
+{
+[v _i `i ~T0 @X0 1 a ]
+[e = _i -> 0 `i ]
+[e $ < _i -> 16 `i 151  ]
+[e $U 152  ]
+[e :U 151 ]
+"226
+[; ;micro_oven_def.c: 226:     {
+{
+"227
+[; ;micro_oven_def.c: 227:         clcd_putch(0xff, (0xD0 + i));
+[e ( _clcd_putch (2 , -> -> 255 `i `uc -> + -> 208 `i _i `uc ]
+"228
+[; ;micro_oven_def.c: 228:         _delay((unsigned long)((100)*(20000000/4000.0)));
+[e ( __delay (1 -> * -> -> 100 `i `d / -> -> 20000000 `l `d .4000.0 `ul ]
+"229
+[; ;micro_oven_def.c: 229:     }
+}
+[e ++ _i -> 1 `i ]
+[e $ < _i -> 16 `i 151  ]
+[e :U 152 ]
+}
+"231
+[; ;micro_oven_def.c: 231:     clear_screen();
+[e ( _clear_screen ..  ]
+"232
+[; ;micro_oven_def.c: 232: }
+[e :UE 147 ]
+}
+"234
+[; ;micro_oven_def.c: 234: void menu_screen(void)
+[v _menu_screen `(v ~T0 @X0 1 ef ]
+"235
+[; ;micro_oven_def.c: 235: {
+{
+[e :U _menu_screen ]
+[f ]
+"236
+[; ;micro_oven_def.c: 236:     clcd_print("1. Micro", (0x80 + 0));
+[e ( _clcd_print (2 , :s 20C -> + -> 128 `i -> 0 `i `uc ]
+"237
+[; ;micro_oven_def.c: 237:     clcd_print("2. Grill", (0xC0 + 0));
+[e ( _clcd_print (2 , :s 21C -> + -> 192 `i -> 0 `i `uc ]
+"238
+[; ;micro_oven_def.c: 238:     clcd_print("3. Convection", (0x90 + 0));
+[e ( _clcd_print (2 , :s 22C -> + -> 144 `i -> 0 `i `uc ]
+"239
+[; ;micro_oven_def.c: 239:     clcd_print("4. Start", (0xD0 + 0));
+[e ( _clcd_print (2 , :s 23C -> + -> 208 `i -> 0 `i `uc ]
+"240
+[; ;micro_oven_def.c: 240: }
+[e :UE 154 ]
+}
+"243
+[; ;micro_oven_def.c: 243: unsigned char micro(unsigned char key,unsigned char reset_flag)
+[v _micro `(uc ~T0 @X0 1 ef2`uc`uc ]
+"244
+[; ;micro_oven_def.c: 244: {
+{
+[e :U _micro ]
+"243
+[; ;micro_oven_def.c: 243: unsigned char micro(unsigned char key,unsigned char reset_flag)
+[v _key `uc ~T0 @X0 1 r1 ]
+[v _reset_flag `uc ~T0 @X0 1 r2 ]
+"244
+[; ;micro_oven_def.c: 244: {
+[f ]
+"245
+[; ;micro_oven_def.c: 245:     if(reset_flag == 0x21)
+[e $ ! == -> _reset_flag `i -> 33 `i 156  ]
+"246
+[; ;micro_oven_def.c: 246:     {
+{
+"247
+[; ;micro_oven_def.c: 247:         timer_flag = 0;
+[e = _timer_flag -> -> 0 `i `uc ]
+"248
+[; ;micro_oven_def.c: 248:         key = 0xFF;
+[e = _key -> -> 255 `i `uc ]
+"250
+[; ;micro_oven_def.c: 250:     }
+}
+[e :U 156 ]
+"251
+[; ;micro_oven_def.c: 251:     if(timer_flag == 0)
+[e $ ! == -> _timer_flag `i -> 0 `i 157  ]
+"252
+[; ;micro_oven_def.c: 252:     {
+{
+"253
+[; ;micro_oven_def.c: 253:         set_time(key);
+[e ( _set_time (1 _key ]
+"254
+[; ;micro_oven_def.c: 254:     }
+}
+[e $U 158  ]
+"255
+[; ;micro_oven_def.c: 255:     else if(timer_flag == 1)
+[e :U 157 ]
+[e $ ! == -> _timer_flag `i -> 1 `i 159  ]
+"256
+[; ;micro_oven_def.c: 256:     {
+{
+"257
+[; ;micro_oven_def.c: 257:         timer(key);
+[e ( _timer (1 _key ]
+"258
+[; ;micro_oven_def.c: 258:     }
+}
+[e $U 160  ]
+"259
+[; ;micro_oven_def.c: 259:     else if(timer_flag == 2)
+[e :U 159 ]
+[e $ ! == -> _timer_flag `i -> 2 `i 161  ]
+"260
+[; ;micro_oven_def.c: 260:     {
+{
+"261
+[; ;micro_oven_def.c: 261:         clear_screen();
+[e ( _clear_screen ..  ]
+"262
+[; ;micro_oven_def.c: 262:         TMR2ON = 0;
+[e = _TMR2ON -> -> 0 `i `b ]
+"263
+[; ;micro_oven_def.c: 263:         RC1 = 1;
+[e = _RC1 -> -> 1 `i `b ]
+"264
+[; ;micro_oven_def.c: 264:         clcd_print("TIME UP!!!", (0xC0 + 3));
+[e ( _clcd_print (2 , :s 24C -> + -> 192 `i -> 3 `i `uc ]
+"265
+[; ;micro_oven_def.c: 265:         clcd_print("Enjoy your meal", (0x90 + 0));
+[e ( _clcd_print (2 , :s 25C -> + -> 144 `i -> 0 `i `uc ]
+"266
+[; ;micro_oven_def.c: 266:         _delay((unsigned long)((2000)*(20000000/4000.0)));
+[e ( __delay (1 -> * -> -> 2000 `i `d / -> -> 20000000 `l `d .4000.0 `ul ]
+"267
+[; ;micro_oven_def.c: 267:         RC1 = 0;
+[e = _RC1 -> -> 0 `i `b ]
+"268
+[; ;micro_oven_def.c: 268:         return 0x05;
+[e ) -> -> 5 `i `uc ]
+[e $UE 155  ]
+"269
+[; ;micro_oven_def.c: 269:     }
+}
+[e $U 162  ]
+"270
+[; ;micro_oven_def.c: 270:     else if(timer_flag == 3)
+[e :U 161 ]
+[e $ ! == -> _timer_flag `i -> 3 `i 163  ]
+"271
+[; ;micro_oven_def.c: 271:     {
+{
+"272
+[; ;micro_oven_def.c: 272:         TMR2ON = 0;
+[e = _TMR2ON -> -> 0 `i `b ]
+"273
+[; ;micro_oven_def.c: 273:         min = 0;
+[e = _min -> -> 0 `i `c ]
+"274
+[; ;micro_oven_def.c: 274:         sec = 0;
+[e = _sec -> -> 0 `i `c ]
+"275
+[; ;micro_oven_def.c: 275:         return 0x05;
+[e ) -> -> 5 `i `uc ]
+[e $UE 155  ]
+"276
+[; ;micro_oven_def.c: 276:     }
+}
+[e :U 163 ]
+[e :U 162 ]
+[e :U 160 ]
+[e :U 158 ]
+"277
+[; ;micro_oven_def.c: 277: }
+[e :UE 155 ]
+}
+"279
+[; ;micro_oven_def.c: 279: unsigned char grill(unsigned char key, unsigned char reset_flag)
+[v _grill `(uc ~T0 @X0 1 ef2`uc`uc ]
+"280
+[; ;micro_oven_def.c: 280: {
+{
+[e :U _grill ]
+"279
+[; ;micro_oven_def.c: 279: unsigned char grill(unsigned char key, unsigned char reset_flag)
+[v _key `uc ~T0 @X0 1 r1 ]
+[v _reset_flag `uc ~T0 @X0 1 r2 ]
+"280
+[; ;micro_oven_def.c: 280: {
+[f ]
+"281
+[; ;micro_oven_def.c: 281:     if(reset_flag == 0x22)
+[e $ ! == -> _reset_flag `i -> 34 `i 165  ]
+"282
+[; ;micro_oven_def.c: 282:     {
+{
+"283
+[; ;micro_oven_def.c: 283:         timer_flag = 0;
+[e = _timer_flag -> -> 0 `i `uc ]
+"284
+[; ;micro_oven_def.c: 284:         key = 0xFF;
+[e = _key -> -> 255 `i `uc ]
+"285
+[; ;micro_oven_def.c: 285:     }
+}
+[e :U 165 ]
+"286
+[; ;micro_oven_def.c: 286:     if(timer_flag == 0)
+[e $ ! == -> _timer_flag `i -> 0 `i 166  ]
+"287
+[; ;micro_oven_def.c: 287:     {
+{
+"288
+[; ;micro_oven_def.c: 288:         set_time(key);
+[e ( _set_time (1 _key ]
+"289
+[; ;micro_oven_def.c: 289:     }
+}
+[e $U 167  ]
+"290
+[; ;micro_oven_def.c: 290:      else if(timer_flag == 1)
+[e :U 166 ]
+[e $ ! == -> _timer_flag `i -> 1 `i 168  ]
+"291
+[; ;micro_oven_def.c: 291:     {
+{
+"292
+[; ;micro_oven_def.c: 292:         timer(key);
+[e ( _timer (1 _key ]
+"293
+[; ;micro_oven_def.c: 293:     }
+}
+[e $U 169  ]
+"295
+[; ;micro_oven_def.c: 295:     else if(timer_flag == 2)
+[e :U 168 ]
+[e $ ! == -> _timer_flag `i -> 2 `i 170  ]
+"296
+[; ;micro_oven_def.c: 296:     {
+{
+"297
+[; ;micro_oven_def.c: 297:         clear_screen();
+[e ( _clear_screen ..  ]
+"298
+[; ;micro_oven_def.c: 298:         TMR2ON = 0;
+[e = _TMR2ON -> -> 0 `i `b ]
+"299
+[; ;micro_oven_def.c: 299:         RC1 = 1;
+[e = _RC1 -> -> 1 `i `b ]
+"300
+[; ;micro_oven_def.c: 300:         clcd_print("TIME UP!!!", (0xC0 + 3));
+[e ( _clcd_print (2 , :s 26C -> + -> 192 `i -> 3 `i `uc ]
+"301
+[; ;micro_oven_def.c: 301:         clcd_print("Enjoy your meal", (0x90 + 0));
+[e ( _clcd_print (2 , :s 27C -> + -> 144 `i -> 0 `i `uc ]
+"302
+[; ;micro_oven_def.c: 302:         _delay((unsigned long)((2000)*(20000000/4000.0)));
+[e ( __delay (1 -> * -> -> 2000 `i `d / -> -> 20000000 `l `d .4000.0 `ul ]
+"303
+[; ;micro_oven_def.c: 303:         RC1 = 0;
+[e = _RC1 -> -> 0 `i `b ]
+"304
+[; ;micro_oven_def.c: 304:         return 0x05;
+[e ) -> -> 5 `i `uc ]
+[e $UE 164  ]
+"305
+[; ;micro_oven_def.c: 305:     }
+}
+[e $U 171  ]
+"307
+[; ;micro_oven_def.c: 307:      else if(timer_flag == 3)
+[e :U 170 ]
+[e $ ! == -> _timer_flag `i -> 3 `i 172  ]
+"308
+[; ;micro_oven_def.c: 308:     {
+{
+"309
+[; ;micro_oven_def.c: 309:         TMR2ON = 0;
+[e = _TMR2ON -> -> 0 `i `b ]
+"310
+[; ;micro_oven_def.c: 310:         min = 0;
+[e = _min -> -> 0 `i `c ]
+"311
+[; ;micro_oven_def.c: 311:         sec = 0;
+[e = _sec -> -> 0 `i `c ]
+"312
+[; ;micro_oven_def.c: 312:         return 0x05;
+[e ) -> -> 5 `i `uc ]
+[e $UE 164  ]
+"313
+[; ;micro_oven_def.c: 313:     }
+}
+[e :U 172 ]
+[e :U 171 ]
+[e :U 169 ]
+[e :U 167 ]
+"315
+[; ;micro_oven_def.c: 315: }
+[e :UE 164 ]
+}
+"318
+[; ;micro_oven_def.c: 318: unsigned char convection(unsigned char key, unsigned char reset_flag)
+[v _convection `(uc ~T0 @X0 1 ef2`uc`uc ]
+"319
+[; ;micro_oven_def.c: 319: {
+{
+[e :U _convection ]
+"318
+[; ;micro_oven_def.c: 318: unsigned char convection(unsigned char key, unsigned char reset_flag)
+[v _key `uc ~T0 @X0 1 r1 ]
+[v _reset_flag `uc ~T0 @X0 1 r2 ]
+"319
+[; ;micro_oven_def.c: 319: {
+[f ]
+"320
+[; ;micro_oven_def.c: 320:     if(reset_flag == 0x23)
+[e $ ! == -> _reset_flag `i -> 35 `i 174  ]
+"321
+[; ;micro_oven_def.c: 321:     {
+{
+"322
+[; ;micro_oven_def.c: 322:         timer_flag = 4;
+[e = _timer_flag -> -> 4 `i `uc ]
+"323
+[; ;micro_oven_def.c: 323:         key = 0xFF;
+[e = _key -> -> 255 `i `uc ]
+"324
+[; ;micro_oven_def.c: 324:     }
+}
+[e :U 174 ]
+"326
+[; ;micro_oven_def.c: 326:     if(timer_flag == 4)
+[e $ ! == -> _timer_flag `i -> 4 `i 175  ]
+"327
+[; ;micro_oven_def.c: 327:     {
+{
+"328
+[; ;micro_oven_def.c: 328:         pre_heat(key);
+[e ( _pre_heat (1 _key ]
+"329
+[; ;micro_oven_def.c: 329:     }
+}
+[e $U 176  ]
+"330
+[; ;micro_oven_def.c: 330:     else if(timer_flag == 0)
+[e :U 175 ]
+[e $ ! == -> _timer_flag `i -> 0 `i 177  ]
+"331
+[; ;micro_oven_def.c: 331:     {
+{
+"332
+[; ;micro_oven_def.c: 332:         set_time(key);
+[e ( _set_time (1 _key ]
+"333
+[; ;micro_oven_def.c: 333:     }
+}
+[e $U 178  ]
+"334
+[; ;micro_oven_def.c: 334:     else if(timer_flag == 1)
+[e :U 177 ]
+[e $ ! == -> _timer_flag `i -> 1 `i 179  ]
+"335
+[; ;micro_oven_def.c: 335:     {
+{
+"336
+[; ;micro_oven_def.c: 336:         timer(key);
+[e ( _timer (1 _key ]
+"337
+[; ;micro_oven_def.c: 337:     }
+}
+[e $U 180  ]
+"338
+[; ;micro_oven_def.c: 338:     else if(timer_flag == 2)
+[e :U 179 ]
+[e $ ! == -> _timer_flag `i -> 2 `i 181  ]
+"339
+[; ;micro_oven_def.c: 339:     {
+{
+"340
+[; ;micro_oven_def.c: 340:         clear_screen();
+[e ( _clear_screen ..  ]
+"341
+[; ;micro_oven_def.c: 341:         TMR2ON = 0;
+[e = _TMR2ON -> -> 0 `i `b ]
+"342
+[; ;micro_oven_def.c: 342:         RC1 = 1;
+[e = _RC1 -> -> 1 `i `b ]
+"343
+[; ;micro_oven_def.c: 343:         clcd_print("TIME UP!!!", (0xC0 + 3));
+[e ( _clcd_print (2 , :s 28C -> + -> 192 `i -> 3 `i `uc ]
+"344
+[; ;micro_oven_def.c: 344:         clcd_print("Enjoy your meal", (0x90 + 0));
+[e ( _clcd_print (2 , :s 29C -> + -> 144 `i -> 0 `i `uc ]
+"345
+[; ;micro_oven_def.c: 345:         _delay((unsigned long)((2000)*(20000000/4000.0)));
+[e ( __delay (1 -> * -> -> 2000 `i `d / -> -> 20000000 `l `d .4000.0 `ul ]
+"346
+[; ;micro_oven_def.c: 346:         RC1 = 0;
+[e = _RC1 -> -> 0 `i `b ]
+"347
+[; ;micro_oven_def.c: 347:         return 0x05;
+[e ) -> -> 5 `i `uc ]
+[e $UE 173  ]
+"348
+[; ;micro_oven_def.c: 348:     }
+}
+[e $U 182  ]
+"349
+[; ;micro_oven_def.c: 349:     else if(timer_flag == 3)
+[e :U 181 ]
+[e $ ! == -> _timer_flag `i -> 3 `i 183  ]
+"350
+[; ;micro_oven_def.c: 350:     {
+{
+"351
+[; ;micro_oven_def.c: 351:         TMR2ON = 0;
+[e = _TMR2ON -> -> 0 `i `b ]
+"352
+[; ;micro_oven_def.c: 352:         min = 0;
+[e = _min -> -> 0 `i `c ]
+"353
+[; ;micro_oven_def.c: 353:         sec = 0;
+[e = _sec -> -> 0 `i `c ]
+"354
+[; ;micro_oven_def.c: 354:         return 0x05;
+[e ) -> -> 5 `i `uc ]
+[e $UE 173  ]
+"355
+[; ;micro_oven_def.c: 355:     }
+}
+[e :U 183 ]
+[e :U 182 ]
+[e :U 180 ]
+[e :U 178 ]
+[e :U 176 ]
+"356
+[; ;micro_oven_def.c: 356: }
+[e :UE 173 ]
+}
+"358
+[; ;micro_oven_def.c: 358: unsigned char start(unsigned char key, unsigned char reset_flag)
+[v _start `(uc ~T0 @X0 1 ef2`uc`uc ]
+"359
+[; ;micro_oven_def.c: 359: {
+{
+[e :U _start ]
+"358
+[; ;micro_oven_def.c: 358: unsigned char start(unsigned char key, unsigned char reset_flag)
+[v _key `uc ~T0 @X0 1 r1 ]
+[v _reset_flag `uc ~T0 @X0 1 r2 ]
+"359
+[; ;micro_oven_def.c: 359: {
+[f ]
+"360
+[; ;micro_oven_def.c: 360:     if(reset_flag == 0x24)
+[e $ ! == -> _reset_flag `i -> 36 `i 185  ]
+"361
+[; ;micro_oven_def.c: 361:     {
+{
+"362
+[; ;micro_oven_def.c: 362:         sec = 30;
+[e = _sec -> -> 30 `i `c ]
+"363
+[; ;micro_oven_def.c: 363:         TMR2ON = 1;
+[e = _TMR2ON -> -> 1 `i `b ]
+"364
+[; ;micro_oven_def.c: 364:         timer_flag = 1;
+[e = _timer_flag -> -> 1 `i `uc ]
+"365
+[; ;micro_oven_def.c: 365:         key = 0xFF;
+[e = _key -> -> 255 `i `uc ]
+"366
+[; ;micro_oven_def.c: 366:     }
+}
+[e :U 185 ]
+"368
+[; ;micro_oven_def.c: 368:     if(timer_flag == 1)
+[e $ ! == -> _timer_flag `i -> 1 `i 186  ]
+"369
+[; ;micro_oven_def.c: 369:     {
+{
+"370
+[; ;micro_oven_def.c: 370:         timer(key);
+[e ( _timer (1 _key ]
+"371
+[; ;micro_oven_def.c: 371:     }
+}
+[e $U 187  ]
+"373
+[; ;micro_oven_def.c: 373:     else if(timer_flag == 2)
+[e :U 186 ]
+[e $ ! == -> _timer_flag `i -> 2 `i 188  ]
+"374
+[; ;micro_oven_def.c: 374:     {
+{
+"375
+[; ;micro_oven_def.c: 375:         clear_screen();
+[e ( _clear_screen ..  ]
+"376
+[; ;micro_oven_def.c: 376:         RC1 = 1;
+[e = _RC1 -> -> 1 `i `b ]
+"377
+[; ;micro_oven_def.c: 377:         TMR2ON = 0;
+[e = _TMR2ON -> -> 0 `i `b ]
+"378
+[; ;micro_oven_def.c: 378:         clcd_print("TIME UP!!!", (0xC0 + 3));
+[e ( _clcd_print (2 , :s 30C -> + -> 192 `i -> 3 `i `uc ]
+"379
+[; ;micro_oven_def.c: 379:         clcd_print("Enjoy your meal", (0x90 + 0));
+[e ( _clcd_print (2 , :s 31C -> + -> 144 `i -> 0 `i `uc ]
+"380
+[; ;micro_oven_def.c: 380:         _delay((unsigned long)((2000)*(20000000/4000.0)));
+[e ( __delay (1 -> * -> -> 2000 `i `d / -> -> 20000000 `l `d .4000.0 `ul ]
+"381
+[; ;micro_oven_def.c: 381:         RC1 = 0;
+[e = _RC1 -> -> 0 `i `b ]
+"382
+[; ;micro_oven_def.c: 382:         return 0x05;
+[e ) -> -> 5 `i `uc ]
+[e $UE 184  ]
+"383
+[; ;micro_oven_def.c: 383:     }
+}
+[e $U 189  ]
+"385
+[; ;micro_oven_def.c: 385:     else if(timer_flag == 3)
+[e :U 188 ]
+[e $ ! == -> _timer_flag `i -> 3 `i 190  ]
+"386
+[; ;micro_oven_def.c: 386:     {
+{
+"387
+[; ;micro_oven_def.c: 387:         TMR2ON = 0;
+[e = _TMR2ON -> -> 0 `i `b ]
+"388
+[; ;micro_oven_def.c: 388:         min = 0;
+[e = _min -> -> 0 `i `c ]
+"389
+[; ;micro_oven_def.c: 389:         sec = 0;
+[e = _sec -> -> 0 `i `c ]
+"390
+[; ;micro_oven_def.c: 390:         return 0x05;
+[e ) -> -> 5 `i `uc ]
+[e $UE 184  ]
+"391
+[; ;micro_oven_def.c: 391:     }
+}
+[e :U 190 ]
+[e :U 189 ]
+[e :U 187 ]
+"392
+[; ;micro_oven_def.c: 392: }
+[e :UE 184 ]
+}
+[a 23C 52 46 32 83 116 97 114 116 0 ]
+[a 12C 84 101 109 112 32 115 104 111 117 108 100 32 110 111 116 0 ]
+[a 20C 49 46 32 77 105 99 114 111 0 ]
+[a 22C 51 46 32 67 111 110 118 101 99 116 105 111 110 0 ]
+[a 19C 77 105 99 114 111 119 97 118 101 32 79 118 101 110 0 ]
+[a 18C 80 111 119 101 114 105 110 103 32 79 110 0 ]
+[a 21C 50 46 32 71 114 105 108 108 0 ]
+[a 25C 69 110 106 111 121 32 121 111 117 114 32 109 101 97 108 0 ]
+[a 27C 69 110 106 111 121 32 121 111 117 114 32 109 101 97 108 0 ]
+[a 29C 69 110 106 111 121 32 121 111 117 114 32 109 101 97 108 0 ]
+[a 31C 69 110 106 111 121 32 121 111 117 114 32 109 101 97 108 0 ]
+[a 14C 80 114 101 45 104 101 97 116 105 110 103 0 ]
+[a 5C 42 58 67 76 69 65 82 32 32 35 58 69 78 84 69 82 0 ]
+[a 17C 42 58 67 76 69 65 82 32 32 35 58 69 78 84 69 82 0 ]
+[a 9C 54 46 83 84 79 80 0 ]
+[a 8C 53 46 80 65 85 83 69 0 ]
+[a 7C 52 46 83 84 65 82 84 47 82 69 83 85 77 69 0 ]
+[a 13C 101 120 99 101 101 100 32 49 56 48 42 67 0 ]
+[a 1C 83 69 84 32 84 73 77 69 32 60 77 77 58 58 83 83 62 0 ]
+[a 10C 83 69 84 32 84 101 109 112 32 60 42 67 62 0 ]
+[a 15C 84 105 109 101 32 108 101 102 116 58 32 48 0 ]
+[a 24C 84 73 77 69 32 85 80 33 33 33 0 ]
+[a 26C 84 73 77 69 32 85 80 33 33 33 0 ]
+[a 28C 84 73 77 69 32 85 80 33 33 33 0 ]
+[a 30C 84 73 77 69 32 85 80 33 33 33 0 ]
+[a 11C 84 69 77 80 32 61 32 0 ]
+[a 6C 84 73 77 69 32 61 32 0 ]
+[a 2C 84 73 77 69 58 32 0 ]
+[a 16C 32 32 32 0 ]
+[a 3C 32 32 0 ]
+[a 4C 32 32 0 ]
